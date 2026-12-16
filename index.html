@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Westhaven Ridge LLC | Custom Websites, E-Commerce and Web Applications</title>
+  <meta name="description" content="WESTHAVEN RIDGE LLC is a Wyoming company that builds custom websites, online stores and web applications, and maintains them after launch.">
+  <link rel="canonical" href="https://www.westhavenridge.com/">
+  <meta name="theme-color" content="#f7f9fa">
+  <meta name="color-scheme" content="light">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.westhavenridge.com/">
+  <meta property="og:title" content="Westhaven Ridge LLC | Custom Websites, E-Commerce and Web Applications">
+  <meta property="og:description" content="Custom websites, online stores and web applications, written by hand and maintained after launch.">
+  <meta property="og:image" content="https://www.westhavenridge.com/assets/og-image.png">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <a class="wordmark" href="index.html" aria-label="Westhaven Ridge, home"><img src="assets/logo.svg" alt="" width="28" height="28">Westhaven Ridge</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="about.html">About</a>
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#contact">Contact</a>
+      <a class="btn" href="mailto:supportwhrllc@gmail.com?subject=New%20project%20-%20Westhaven%20Ridge">Start a project</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero: the name, with a live website set in its word space -->
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 class="hero-line" id="hero-title">
+        <span class="word w1">Westhaven</span>
+        <a class="slot" href="#build" aria-label="Open the live storefront builder" tabindex="-1">
+          <span class="slot-scale" id="slot-store" data-ui aria-hidden="true"></span>
+        </a>
+        <span class="word w2">Ridge</span>
+      </h1>
+      <div class="hero-foot">
+        <p class="legal">WESTHAVEN RIDGE LLC · Wyoming limited liability company</p>
+        <p class="sub">Custom websites, online stores and web applications, written by hand and maintained after launch.</p>
+        <div class="actions">
+          <a class="btn" href="mailto:supportwhrllc@gmail.com?subject=New%20project%20-%20Westhaven%20Ridge">Start a project</a>
+          <a class="tlink" href="#services">Explore services</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Intro statement with interface crops set into the line -->
+    <section class="intro" aria-label="Introduction">
+      <p class="statement rise">We write
+        <span class="thumb" aria-hidden="true" data-ui><span style="background:#16242b;color:#8fd3da;font:600 .3em/1 var(--serif);display:grid;place-items:center">&lt;/&gt;</span></span>
+        websites, online
+        <span class="thumb" aria-hidden="true" data-ui><span style="background:#0d7480;color:#fff;font:700 .3em/1 system-ui,sans-serif;display:grid;place-items:center">Cart 2</span></span>
+        stores and web applications line by line, then keep them
+        <span class="thumb" aria-hidden="true" data-ui><span style="background:#fff;color:#2f7a52;font:700 .3em/1 system-ui,sans-serif;display:grid;place-items:center">200 OK</span></span>
+        running long after launch.</p>
+    </section>
+
+    <!-- The ridge: the name drawn in code, moving with scroll and pointer -->
+    <div class="ridge" aria-hidden="true"><canvas id="ridge"></canvas></div>
+
+    <!-- The live thing: build a storefront -->
+    <section class="builder" id="build" aria-labelledby="build-title">
+      <div class="builder-grid">
+        <div class="builder-copy">
+          <h2 id="build-title" class="rise">Build a store, right here.</h2>
+          <p class="rise" style="--i:1">Change the name, the products, the colour and the layout. The storefront on the right is real code, running in your browser, and you can read every line of it.</p>
+          <form class="controls rise" style="--i:2" id="builder-form" onsubmit="return false">
+            <div>
+              <label for="f-name">Store name</label>
+              <input type="text" id="f-name" name="name" maxlength="28" value="Ridgeline Coffee" autocomplete="off" spellcheck="false">
+            </div>
+            <div>
+              <label for="f-kind">What it sells</label>
+              <select id="f-kind" name="kind">
+                <option value="coffee">Coffee</option>
+                <option value="apparel">Apparel</option>
+                <option value="ceramics">Ceramics</option>
+                <option value="books">Books</option>
+              </select>
+            </div>
+            <fieldset>
+              <legend>Colour</legend>
+              <div class="choices">
+                <label class="choice"><input type="radio" name="color" value="#0d7480" checked><span><i style="background:#0d7480"></i>Teal</span></label>
+                <label class="choice"><input type="radio" name="color" value="#b4412c"><span><i style="background:#b4412c"></i>Brick</span></label>
+                <label class="choice"><input type="radio" name="color" value="#2f5d3a"><span><i style="background:#2f5d3a"></i>Pine</span></label>
+                <label class="choice"><input type="radio" name="color" value="#18242a"><span><i style="background:#18242a"></i>Slate</span></label>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>Layout</legend>
+              <div class="choices">
+                <label class="choice"><input type="radio" name="layout" value="grid" checked><span>Grid</span></label>
+                <label class="choice"><input type="radio" name="layout" value="list"><span>List</span></label>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>Currency</legend>
+              <div class="choices">
+                <label class="choice"><input type="radio" name="cur" value="USD" checked><span>USD</span></label>
+                <label class="choice"><input type="radio" name="cur" value="EUR"><span>EUR</span></label>
+                <label class="choice"><input type="radio" name="cur" value="MXN"><span>MXN</span></label>
+              </div>
+            </fieldset>
+            <a class="btn send" id="send-config" href="mailto:supportwhrllc@gmail.com?subject=Store%20project">Send this store to us</a>
+          </form>
+        </div>
+
+        <div class="stage rise" style="--i:1">
+          <div class="tabs" role="tablist" aria-label="Storefront view">
+            <button type="button" role="tab" id="tab-preview" aria-selected="true" aria-controls="panel-preview">Preview</button>
+            <button type="button" role="tab" id="tab-code" aria-selected="false" aria-controls="panel-code" tabindex="-1">Code</button>
+          </div>
+          <div class="panel" id="panel-preview" role="tabpanel" aria-labelledby="tab-preview">
+            <div class="store" id="store" data-ui aria-live="polite">
+              <noscript><p style="padding:20px">The live storefront needs JavaScript. Write to supportwhrllc@gmail.com and we will send you a demo.</p></noscript>
+            </div>
+          </div>
+          <div class="panel" id="panel-code" role="tabpanel" aria-labelledby="tab-code" hidden>
+            <pre class="codebox"><code id="code-out"></code></pre>
+            <button type="button" class="btn copy" id="copy-code">Copy code</button>
+          </div>
+          <p class="demo-note">Sample products and prices, for demonstration only.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services: six rows hanging from one axis -->
+    <section class="services" id="services" aria-labelledby="services-title">
+      <div class="services-head"><h2 id="services-title" class="rise">Six kinds of work, one standard.</h2></div>
+
+      <article class="row">
+        <div class="row-text rise"><h3>Custom websites</h3><p>Company and brand websites designed around your content, fast on every device and easy for you to update.</p></div>
+        <figure class="row-fig w-m rise" style="--i:1" aria-label="Example of a company website layout" data-ui>
+          <div class="ui ui-page"><div class="bar"><span>Northfield Studio</span><span>About · Work · Contact</span></div><div class="blk"><strong>Furniture made to order.</strong><em>Solid oak, built in small batches.</em></div><div class="cols"><div>Tables</div><div>Chairs</div><div>Shelving</div><div>Visit us</div></div></div>
+        </figure>
+      </article>
+
+      <article class="row">
+        <div class="row-text rise"><h3>E-commerce solutions</h3><p>Online stores with product catalogues, carts, checkout and payment integrations, set up for the way you sell.</p></div>
+        <figure class="row-fig w-l rise" style="--i:1" aria-label="Example of a shopping cart summary" data-ui>
+          <div class="ui ui-cart"><div><span>Field jacket × 1</span><span>$148.00</span></div><div><span>Wool cap × 2</span><span>$56.00</span></div><div><span>Shipping</span><span>$9.00</span></div><div class="sum"><span>Total</span><span>$213.00</span></div></div>
+        </figure>
+      </article>
+
+      <article class="row">
+        <div class="row-text rise"><h3>Web applications</h3><p>Portals, booking tools, dashboards and internal systems with accounts, forms and data that behave correctly.</p></div>
+        <figure class="row-fig w-s rise" style="--i:1" aria-label="A working form field with validation" data-ui>
+          <div class="ui ui-form"><label for="demo-email">Work email</label><input id="demo-email" type="email" placeholder="name@company.com" required><small>Type an address: the field checks it as you go.</small></div>
+        </figure>
+      </article>
+
+      <article class="row">
+        <div class="row-text rise"><h3>Website maintenance</h3><p>Updates, backups, security fixes, content changes and performance checks after the site is live.</p></div>
+        <figure class="row-fig w-m rise" style="--i:1" aria-label="Example maintenance checklist" data-ui>
+          <div class="ui ui-log"><div><b></b><span>Dependencies updated</span></div><div><b></b><span>Backup stored and verified</span></div><div><b></b><span>SSL certificate renewed</span></div><div><b></b><span>Broken links checked</span></div><div><b></b><span>Content changes published</span></div></div>
+        </figure>
+      </article>
+
+      <article class="row">
+        <div class="row-text rise"><h3>User interface design</h3><p>Layouts, type, colour and components defined once and applied consistently across every screen.</p></div>
+        <figure class="row-fig w-l rise" style="--i:1" aria-label="The colour and type tokens of this website" data-ui>
+          <div class="ui ui-tokens"><i style="background:#1f3038"></i><i style="background:#0d7480"></i><i style="background:#c4d0d6"></i><p>Newsreader, one family. Slate, teal and frost: the tokens this page is built from.</p></div>
+        </figure>
+      </article>
+
+      <article class="row">
+        <div class="row-text rise"><h3>Platform integrations</h3><p>Connections between your site and the tools you already use: payments, email, CRMs, inventory and analytics.</p></div>
+        <figure class="row-fig w-s rise" style="--i:1" aria-label="Example webhook payload">
+          <pre class="ui-json"><code>{
+  "event": "order.created",
+  "order": {
+    "id": "A-1042",
+    "items": 3,
+    "total": 213.00,
+    "currency": "USD"
+  },
+  "sync": [
+    "inventory",
+    "email",
+    "crm"
+  ]
+}</code></pre>
+        </figure>
+      </article>
+    </section>
+
+    <!-- Process: one verb at a time, each with a live artefact of this site -->
+    <section class="verbs" id="process" aria-labelledby="process-title">
+      <h2 id="process-title" class="sr-only">How a project runs</h2>
+      <div class="verb-panel">
+        <div class="verb-sticky"><p class="verb" aria-hidden="true">Plan</p></div>
+        <div class="verb-art"><div class="artefact rise"><h3 class="sr-only">Plan</h3>
+          <ul class="tree"><li><a href="index.html">Home</a><ul><li><a href="#build">Live storefront</a></li><li><a href="#services">Services</a></li><li><a href="#process">Process</a></li><li><a href="#contact">Contact</a></li></ul></li><li><a href="about.html">About</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Use</a></li></ul>
+          <h4 class="cap">The map of this website</h4></div></div>
+        <p class="verb-note">We agree on goals, pages, content and features before a line of code is written.</p>
+      </div>
+      <div class="verb-panel">
+        <div class="verb-sticky"><p class="verb" aria-hidden="true">Design</p></div>
+        <div class="verb-art"><div class="artefact rise"><h3 class="sr-only">Design</h3>
+          <div class="typescale" style="margin-bottom:16px"><p style="font-size:2.6rem;letter-spacing:-.04em;font-weight:340">Display</p><p style="font-size:1.6rem">Heading</p><p style="font-size:1.0625rem">Body text, set at 17 to 20 pixels.</p></div>
+          <div class="swatches"><div style="background:#dde4e8;color:#1f3038">Frost</div><div style="background:#ecf0f2;color:#1f3038">Mist</div><div style="background:#0d7480;color:#fff">Teal</div><div style="background:#1f3038;color:#fff">Slate</div></div>
+          <h4 class="cap">The tokens of this website</h4></div></div>
+        <p class="verb-note">Layouts and components are designed and approved before they are built.</p>
+      </div>
+      <div class="verb-panel dark">
+        <div class="verb-sticky"><p class="verb" aria-hidden="true">Build</p></div>
+        <div class="verb-art"><div class="artefact rise"><h3 class="sr-only">Build</h3>
+          <pre class="src" aria-label="Source code of this page's script"><code id="own-src">Loading…</code></pre>
+          <h4 class="cap">The script running this page, right now</h4></div></div>
+        <p class="verb-note">Everything is written for your project, tested on real devices and reviewed with you.</p>
+      </div>
+      <div class="verb-panel">
+        <div class="verb-sticky"><p class="verb" aria-hidden="true">Launch</p></div>
+        <div class="verb-art"><div class="artefact rise"><h3 class="sr-only">Launch</h3>
+          <dl class="metrics" id="metrics"><dt>Measuring…</dt><dd></dd></dl>
+          <h4 class="cap">How this page loaded on your device</h4></div></div>
+        <p class="verb-note">Domain, hosting, SSL and analytics are set up, and the site goes live with a final check.</p>
+      </div>
+      <div class="verb-panel">
+        <div class="verb-sticky"><p class="verb" aria-hidden="true">Maintain</p></div>
+        <div class="verb-art"><div class="artefact rise"><h3 class="sr-only">Maintain</h3>
+          <ul class="checks" id="checks"><li><span>Checking…</span><span></span></li></ul>
+          <h4 class="cap">Files of this page, checked <span id="checked-at">now</span></h4></div></div>
+        <p class="verb-note">After launch we keep the site updated, backed up and working as your business changes.</p>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" aria-labelledby="about-title">
+      <h2 id="about-title" class="sr-only">About the company</h2>
+      <div class="about-grid">
+        <dl class="facts rise">
+          <div><dt>Legal name</dt><dd>WESTHAVEN RIDGE LLC</dd></div>
+          <div><dt>Organized in</dt><dd>Wyoming, 2026</dd></div>
+          <div><dt>Write to</dt><dd><a class="tlink" href="mailto:supportwhrllc@gmail.com">supportwhrllc@gmail.com</a></dd></div>
+        </dl>
+        <div class="bio rise" style="--i:1">
+          <p><img class="mark" src="assets/logo.svg" alt="" width="128" height="128"><strong>Westhaven Ridge</strong> is a Wyoming web development company. We build custom websites, online stores and web applications, design their interfaces, connect their platforms and maintain them.</p>
+          <p>Every project is custom programming: no template sold twice, code you can read, and a site that stays fast, accessible and up to date. <a class="tlink" href="about.html">More about the company</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact band -->
+    <section class="contact" id="contact" aria-labelledby="contact-q">
+      <div class="contact-grid">
+        <p class="rise">New website, new store, an application to build or a site that needs looking after: tell us about it.</p>
+        <img class="contact-art rise" style="--i:1" src="assets/logo.svg" alt="" width="160" height="160">
+        <div class="contact-links rise" style="--i:2">
+          <h2 id="contact-q">Where should we start?</h2>
+          <ul>
+            <li><a class="tlink" href="mailto:supportwhrllc@gmail.com?subject=New%20project%20-%20Westhaven%20Ridge">supportwhrllc@gmail.com</a></li>
+            <li><a class="tlink" href="#build">Build a sample store first</a></li>
+          </ul>
+          <small>525 Randall Ave, Ste 100-1542, Cheyenne, WY 82001</small>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="foot-top">
+      <a class="w" href="index.html"><img src="assets/logo.svg" alt="" width="24" height="24">Westhaven Ridge</a>
+      <p>WESTHAVEN RIDGE LLC<br>A Wyoming limited liability company</p>
+      <p>525 Randall Ave, Ste 100-1542<br>Cheyenne, WY 82001, United States</p>
+      <p>Custom websites, e-commerce and web applications.</p>
+      <a class="top tlink" href="#top">Back to top</a>
+    </div>
+    <a class="foot-mail" href="mailto:supportwhrllc@gmail.com"><span>supportwhrllc</span><span>@gmail.com</span></a>
+    <div class="foot-meta">
+      <span><a class="tlink" href="about.html">About</a> · <a class="tlink" href="privacy.html">Privacy Policy</a> · <a class="tlink" href="terms.html">Terms of Use</a></span>
+      <span>Set in Newsreader (SIL Open Font License)</span>
+      <span>&copy; <span data-year>2026</span> WESTHAVEN RIDGE LLC</span>
+    </div>
+  </footer>
+
+  <div class="cookie" id="cookie" role="region" aria-label="Cookie notice" hidden>
+    <p>We use essential browser storage to run this website and remember your choice. See our <a href="privacy.html">Privacy Policy</a>.</p>
+    <div class="cookie-actions">
+      <button type="button" class="btn ghost" data-cookie="reject">Reject</button>
+      <button type="button" class="btn" data-cookie="accept">Accept</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
